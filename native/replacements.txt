@@ -1,0 +1,30 @@
+# Game functions replaced by host code in native/src/main.c, for Wii Play (USA, RHAE01, revision 1). One "address name"
+# per line. Wii Play links a 2006 SDK, older than Resort's: the cache, memory and SDK functions were named with
+# Dolphin's signature database (scripts/dsy_names.py), the rest found from Resort's by matching function bodies
+# (scripts/port_addresses.py) and by hand (scripts/dolhunt.py). See docs/WII-PLAY.md.
+800EDAE4 __OSInitAudioSystem
+800EDCAC __OSStopAudioSystem
+80183B50 OSReport
+800EF9C4 OSFatal
+800FFE6C WUDInit
+80105960 __AXOutInitDSP
+8010AA50 GKI_getbuf
+801138E4 BTA_HhSendData
+80113A88 BluetoothTick
+800AC88C DecompressWatch
+80105848 AICallbackWatch
+801384E8 DSPCheckMailToDSP
+8013851C DSPSendMailToDSP
+800EDD8C DCInvalidateRange
+800EDDB8 DCFlushRange
+800EDDE8 DCStoreRange
+800EDE18 DCFlushRangeNoSync
+800EDE44 DCStoreRangeNoSync
+800EDE70 DCZeroRange
+800EDE9C ICInvalidateRange
+80004000 memcpy
+800B52FC memmove
+80004104 memset
+800A6B14 ControllerUpdateWatch
+8019A458 ExStatusCalcWatch
+800DFD18 GXCopyTexWatch

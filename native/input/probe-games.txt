@@ -1,0 +1,14 @@
+# Wii Play, from a save: to the game select.
+900 A
+908 -
+1500 A+B
+1512 -
+2100 - ptr -0.25 -0.14
+2200 A ptr -0.25 -0.14
+2210 - ptr -0.25 -0.14
+3500 A ptr 0 0
+3510 - ptr 0 0
+4200 A ptr -0.5 0
+4210 - ptr 0 0
+5000 A+B ptr 0 0
+5010 - ptr 0 0
